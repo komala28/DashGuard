@@ -1,0 +1,94 @@
+{
+    "project": "DashGuard",
+    "generated_at": "2026-12-19T15:49:16.967313+00:00",
+    "total_records": 5,
+    "validation_status": "Warnings found",
+    "validation_findings": [
+        "Expected price: 1 zero or negative prices",
+        "Price differences requiring investigation: 2 records"
+    ],
+    "anomaly_count": 1,
+    "anomalies": [
+        {
+            "row_number": 3,
+            "Region": "South",
+            "Plan": "Standard",
+            "Segment": "Retail",
+            "Channel": "Online",
+            "Expected price": 1000.0,
+            "Actual price": 800.0,
+            "Deviation percentage": 20.0
+        }
+    ],
+    "root_cause_analysis": {
+        "Region": [
+            {
+                "Region": "East",
+                "total_price_difference": 50,
+                "record_count": 1
+            },
+            {
+                "Region": "North",
+                "total_price_difference": -1000,
+                "record_count": 2
+            },
+            {
+                "Region": "South",
+                "total_price_difference": 200,
+                "record_count": 2
+            }
+        ],
+        "Plan": [
+            {
+                "Plan": "Basic",
+                "total_price_difference": -950,
+                "record_count": 3
+            },
+            {
+                "Plan": "Premium",
+                "total_price_difference": 0,
+                "record_count": 1
+            },
+            {
+                "Plan": "Standard",
+                "total_price_difference": 200,
+                "record_count": 1
+            }
+        ],
+        "Segment": [
+            {
+                "Segment": "Business",
+                "total_price_difference": 50,
+                "record_count": 2
+            },
+            {
+                "Segment": "Retail",
+                "total_price_difference": 200,
+                "record_count": 2
+            },
+            {
+                "Segment": "SMB",
+                "total_price_difference": -1000,
+                "record_count": 1
+            }
+        ],
+        "Channel": [
+            {
+                "Channel": "Direct",
+                "total_price_difference": -1000,
+                "record_count": 2
+            },
+            {
+                "Channel": "Online",
+                "total_price_difference": 200,
+                "record_count": 2
+            },
+            {
+                "Channel": "Partner",
+                "total_price_difference": 50,
+                "record_count": 1
+            }
+        ]
+    },
+    "ai_explanation": "**Data Quality Analysis Report**\n\n**Overall Findings**\n\nThis report summarizes the findings from the data quality analysis of the provided data. The analysis identified several data quality issues, unusual price movements, and areas requiring further investigation.\n\n**Data Quality Issues**\n\nThe validation findings indicate that there are two main data quality issues:\n\n1. The presence of expected zero or negative prices, which may indicate a missing or invalid value in the dataset.\n2. Price differences requiring investigation, which may indicate a discrepancy between expected and actual prices.\n\nThese issues warrant further investigation to determine the root cause and assess their impact on the overall data quality.\n\n**Unusual Price Movements**\n\nThe analysis of price anomalies reveals one record with a deviation percentage of 20.0, indicating a 20% difference between the expected and actual prices. The record details are as follows:\n\n| Row Number | Region | Plan | Segment | Channel | Expected Price | Actual Price | Deviation Percentage |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 3 | South | Standard | Retail | Online | 1000.0 | 800.0 | 20.0 |\n\nThis record warrants further investigation to determine the reason for the price deviation.\n\n**Regions and Plans Requiring Investigation**\n\nThe root-cause analysis reveals the following regions and plans with significant price differences:\n\n* Region: North, Plan: Basic, Segment: SMB, Channel: Direct\n* Region: South, Plan: Standard, Segment: Retail, Channel: Online\n* Region: East, Plan: Premium, Segment: Business, Channel: Partner\n\nThese regions and plans require further investigation to determine the root cause of the price differences.\n\n**Suggested Next Investigation Steps**\n\nBased on the findings, the following investigation steps are suggested:\n\n1. Conduct a detailed analysis of the price anomaly record to determine the reason for the price deviation.\n2. Investigate the root cause of the price differences in the specified regions and plans.\n3. Verify the accuracy of the data and ensure that there are no missing or invalid values.\n4. Review the business processes and procedures related to price management to identify potential areas for improvement.\n\nBy investigating these areas, we can gain a better understanding of the data quality issues and implement necessary corrections to improve the overall data quality.\n\n**Conclusion**\n\nThis report summarizes the findings from the data quality analysis of the provided data. The analysis identified several data quality issues, unusual price movements, and areas requiring further investigation. By investigating these areas, we can gain a better understanding of the data quality issues and implement necessary corrections to improve the overall data quality."
+}

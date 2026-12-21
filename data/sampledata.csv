@@ -1,0 +1,6 @@
+﻿Region,Plan,Segment,Channel,Expected price,Actual price
+South,Basic,Retail,Online,500,500
+South,Standard,Retail,Online,1000,800
+North,Premium,Business,Direct,1500,1500
+East,Basic,Business,Partner,500,450
+North,Basic,SMB,Direct,-100,900

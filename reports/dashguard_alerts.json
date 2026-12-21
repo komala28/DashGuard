@@ -1,0 +1,31 @@
+{
+    "generated_at": "2026-12-19T15:56:47.066516+00:00",
+    "total_alerts": 3,
+    "alerts": [
+        {
+            "severity": "MEDIUM",
+            "category": "Data Quality",
+            "message": "Expected price: 1 zero or negative prices"
+        },
+        {
+            "severity": "MEDIUM",
+            "category": "Data Quality",
+            "message": "Price differences requiring investigation: 2 records"
+        },
+        {
+            "severity": "HIGH",
+            "category": "Price Anomaly",
+            "message": "South region, Standard plan has a 20.0% price deviation.",
+            "details": {
+                "row_number": 3,
+                "Region": "South",
+                "Plan": "Standard",
+                "Segment": "Retail",
+                "Channel": "Online",
+                "Expected price": 1000.0,
+                "Actual price": 800.0,
+                "Deviation percentage": 20.0
+            }
+        }
+    ]
+}
