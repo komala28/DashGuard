@@ -28,26 +28,56 @@ st.set_page_config(
 
 st.markdown("""
 <style>
+
+/* Main background */
 .stApp {
-    background-color: #f4f7fb;
+    background-color: #101827;
+    color: #E5E7EB;
 }
+
+/* Headings */
+h1, h2, h3 {
+    color: #E5E7EB !important;
+}
+
+/* Paragraphs */
+p, label, span {
+    color: #CBD5E1;
+}
+
+/* Sidebar */
 [data-testid="stSidebar"] {
-    background-color: #101b35;
+    background-color: #172338;
 }
-[data-testid="stSidebar"] * {
-    color: white !important;
-}
-.metric-card {
-    background: white;
-    padding: 20px;
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: #1E293B;
+    padding: 18px;
     border-radius: 12px;
-    border: 1px solid #e5eaf2;
+    border: 1px solid #334155;
 }
-.main-title {
-    font-size: 32px;
-    font-weight: 700;
-    color: #172554;
+
+/* Buttons */
+.stButton > button {
+    background-color: #3B82F6;
+    color: white;
+    border-radius: 8px;
+    border: none;
 }
+
+/* Buttons hover */
+.stButton > button:hover {
+    background-color: #2563EB;
+    color: white;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
