@@ -20,6 +20,10 @@ SRC_DIR = PROJECT_ROOT / "src"
 
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
+try:
+    from operations_analytics import render_operations_analytics
+except ImportError:
+    render_operations_analytics = None
 
 from ai_assistant import analyze_question, get_suggested_questions
 
