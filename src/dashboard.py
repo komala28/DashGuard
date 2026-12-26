@@ -1590,13 +1590,19 @@ elif selected_page == "AI Data Assistant":
             key="ask_assistant"
         ):
 
-            answer = answer_data_question(
+           ''' answer = answer_data_question(
                 question,
                 df,
                 webhook_url=st.secrets.get("https://komala28.app.n8n.cloud/webhook/dashguard-agent"),
                 api_key=st.secrets.get("N8N_API_KEY")
-            )
+            )'''
 
+           answer = analyze_question(
+            df,
+            question,
+            webhook_url=st.secrets.get("N8N_WEBHOOK_URL"),
+            api_key=st.secrets.get("N8N_API_KEY")
+            )
             st.session_state.assistant_history.append({
                 "question": question,
                 "answer": answer,
