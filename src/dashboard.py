@@ -1,4 +1,5 @@
 
+from src.ai_assistant import analyze_question, get_suggested_questions
 import requests
 import sys
 import json
