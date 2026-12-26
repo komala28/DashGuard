@@ -374,6 +374,7 @@ with st.sidebar:
 
     pages = [
         "Executive Overview",
+        "Operations Analytics",
         "Data Workspace",
         "Data Quality",
         "Anomaly Intelligence",
@@ -491,7 +492,19 @@ df = get_active_dataset()
 # 9. EXECUTIVE OVERVIEW
 # ============================================================
 
-if selected_page == "Executive Overview":
+if selected_page == "Operations Analytics":
+
+    if df is None:
+        st.info("Upload a dataset first from Data Workspace.")
+
+    elif render_operations_analytics is None:
+        st.error("Operations Analytics module could not be loaded.")
+
+    else:
+        render_operations_analytics(df)
+
+
+elif selected_page == "Executive Overview":
 
     render_section_title(
         "Executive Overview",
